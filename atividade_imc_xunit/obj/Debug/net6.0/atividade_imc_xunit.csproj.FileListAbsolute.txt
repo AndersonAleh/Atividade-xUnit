@@ -1,0 +1,5 @@
+C:\Users\Anderson Noot\Desktop\Atividade XUNIT\atividade_imc_xunit\obj\Debug\net6.0\atividade_imc_xunit.csproj.AssemblyReference.cache
+C:\Users\Anderson Noot\Desktop\Atividade XUNIT\atividade_imc_xunit\obj\Debug\net6.0\atividade_imc_xunit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anderson Noot\Desktop\Atividade XUNIT\atividade_imc_xunit\obj\Debug\net6.0\atividade_imc_xunit.AssemblyInfoInputs.cache
+C:\Users\Anderson Noot\Desktop\Atividade XUNIT\atividade_imc_xunit\obj\Debug\net6.0\atividade_imc_xunit.AssemblyInfo.cs
+C:\Users\Anderson Noot\Desktop\Atividade XUNIT\atividade_imc_xunit\obj\Debug\net6.0\atividade_imc_xunit.csproj.CoreCompileInputs.cache
